@@ -29,14 +29,14 @@ export default function VAPortfolio() {
   ];
 
   return (
-    <div className="min-h-screen bg-gray-100 text-gray-900 p-6">
+    <div className="min-h-screen bg-gradient-to-br from-slate-100 via-white to-gray-200 text-gray-900 p-6">
       <div className="max-w-6xl mx-auto">
-        <header className="bg-white rounded-3xl shadow-lg p-10 mb-8">
+        <header className="bg-white/90 backdrop-blur-sm border border-gray-200 rounded-3xl shadow-2xl p-10 mb-8">
           <div className="flex flex-col md:flex-row items-center gap-8">
            <img
   src="/profile.jpg"
   alt="Profile"
-  className="w-40 h-40 rounded-full object-cover"
+  className="w-40 h-40 rounded-full object-cover border-4 border-white shadow-2xl"
 />
 
             <div>
@@ -83,7 +83,7 @@ export default function VAPortfolio() {
               {skills.map((skill) => (
                 <span
                   key={skill}
-                  className="bg-gray-200 px-4 py-2 rounded-full text-sm font-medium"
+                  className="bg-gradient-to-r from-slate-200 to-gray-100 px-4 py-2 rounded-full text-sm font-medium shadow-sm hover:shadow-md transition"
                 >
                   {skill}
                 </span>
@@ -99,7 +99,7 @@ export default function VAPortfolio() {
             {projects.map((project) => (
               <div
                 key={project.title}
-                className="bg-white rounded-3xl shadow-lg p-6 hover:shadow-2xl transition"
+                className="bg-white/90 backdrop-blur-sm border border-gray-200 rounded-3xl shadow-xl p-6 hover:-translate-y-2 hover:shadow-2xl transition duration-300"
               >
                 <h3 className="text-xl font-semibold mb-3">
                   {project.title}
@@ -136,7 +136,7 @@ export default function VAPortfolio() {
           </div>
         </section>
 
-        <footer className="bg-black text-white rounded-3xl p-8 text-center">
+        <footer className="bg-gradient-to-r from-black via-gray-900 to-slate-800 text-white rounded-3xl p-8 text-center shadow-2xl">
           <h2 className="text-2xl font-bold mb-3">
             Let’s Work Together
           </h2>
